@@ -28,6 +28,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'core', #6 paso: registrar la app core
 ]
 
 MIDDLEWARE = [
@@ -65,9 +66,14 @@ WSGI_APPLICATION = 'entorno_seguro.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql', #5
         # 'NAME': BASE_DIR / 'db.sqlite3',
-        'NAME': config('DATABASE_NAME', default='db.sqlite3') #4
+        #'NAME': config('DATABASE_NAME', default='db.sqlite3') #4
+        'NAME': config('DATABASE_NAME'), #5
+        'USER': config('DATABASE_USER'), #5
+        'PASSWORD': config('DATABASE_PASSWORD'), #5
+        'HOST': config('DATABASE_HOST'), #5
+        'PORT': config('DATABASE_PORT')  #5
     }
 }
 

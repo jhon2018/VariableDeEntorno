@@ -1,2 +1,5 @@
 .venv
+__pycache__
+__init__.py
+
 entorno_seguro/entorno_seguro/__pycache__
