@@ -49,4 +49,9 @@ python manage.py migrate --se crea por default db.sqlite3, podras modificarlo
 
 12. revisas la tabla creada en postgress, y si fue con exito. lograstes proteger tus variables de conexion en settings.py quien lo vea no sabra tu autenticacion solo vera configuraciones , nunca compartas el .env
 
-13. 
+## PARA NO OLVIDARSE
+1. ir core/admin.py registrar el modelo en el Admin de django
+2. entorno_seguro> python manage.py createsuperuser
+3. acceso al panel de admin jveras | 47736559 
+4. python manage.py runserver
+5. http://127.0.0.1:8000/admin/

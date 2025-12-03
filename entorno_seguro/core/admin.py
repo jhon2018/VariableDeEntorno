@@ -1,3 +1,5 @@
 from django.contrib import admin
+from .models import EMpleado
 
-# Register your models here.
+# registrar el modelo en el admin
+admin.site.register(EMpleado)
